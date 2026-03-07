@@ -28,13 +28,38 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.characterPic = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.characterPic)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // characterPic
+            // 
+            this.characterPic.Image = global::BlokMelati1997.Properties.Resources.D2;
+            this.characterPic.Location = new System.Drawing.Point(55, 300);
+            this.characterPic.Name = "characterPic";
+            this.characterPic.Size = new System.Drawing.Size(59, 67);
+            this.characterPic.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.characterPic.TabIndex = 0;
+            this.characterPic.TabStop = false;
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.characterPic);
+            this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
+            this.KeyDown += new System.Windows.Forms.KeyEventHandler(this.Form1_KeyDown);
+            ((System.ComponentModel.ISupportInitialize)(this.characterPic)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.PictureBox characterPic;
     }
 }
 
